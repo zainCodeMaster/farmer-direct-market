@@ -1,0 +1,11 @@
+{
+  "name": "pfdm",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "mkdir -p dist && cp -r css js *.html dist/",
+    "preview": "vite preview"
+  }
+}
